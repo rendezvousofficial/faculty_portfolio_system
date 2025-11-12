@@ -1,0 +1,25 @@
+{
+  "name": "faculty_information",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node gateway/server.js",
+    "dev:personal": "nodemon personal/server.js",
+    "dev:academic": "nodemon academic/server.js",
+    "dev:employment": "nodemon employment/server.js",
+    "dev:gateway": "nodemon gateway/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.3",
+    "pdfkit": "^0.17.2"
+  }
+}
